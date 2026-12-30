@@ -51,7 +51,7 @@ jobs:
       - name: Restore Buck action cache
         if: runner.os != 'Windows'
         id: cache
-        uses: gilescope/rebuck@d4426bb4ad5a58134ad69f8c0afcdb2b43229865
+        uses: gilescope/rebuck@775955fff0b397d5a7ffde511a51e2ddcf5d9a23
         with:
           max-size-gb: "4"
           cache-key-prefix: cm-testsuite-buck-v1-${{ matrix.runner }}-${{ hashFiles('bins/buck2') }}
